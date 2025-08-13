@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de MVPs - Ragnarok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Controle de MVPs</h1>
+
+    <h2>MVPs Ativos</h2>
+    <div id="activeMVPs" class="mvp-list"></div>
+
+    <h2>Todos os MVPs</h2>
+    <div id="allMVPs" class="mvp-list"></div>
+
+    <!-- Modal de seleção de coordenadas -->
+    <div id="mapModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <h3>Selecione o local da morte</h3>
+            <img id="mapImage" src="" alt="Mapa" class="modal-map" style="cursor:crosshair;">
+            <p id="coords"></p>
+            <button id="confirmDeath">Confirmar</button>
+        </div>
+    </div>
+
+    <!-- Script no final para garantir que todo HTML já carregou -->
+    <script src="script.js"></script>
+
+</body>
+</html>

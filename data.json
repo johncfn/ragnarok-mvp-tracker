@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Baphomet",
+    "map": "prt_maze03",
+    "respawn_minutes": 1,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1039.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/prt_maze03.webp"
+  },
+  {
+    "id": 2,
+    "name": "Ifrit",
+    "map": "thor_v03",
+    "respawn_minutes": 660,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1832.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/thor_v03.webp"
+  },
+  {
+    "id": 3,
+    "name": "Lord of Death",
+    "map": "niflheim",
+    "respawn_minutes": 480,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1373.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/bl_death.webp"
+  },
+  {
+    "id": 4,
+    "name": "Doppelganger",
+    "map": "gef_dun02",
+    "respawn_minutes": 120,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1046.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/gef_dun02.webp"
+  },
+  {
+    "id": 5,
+    "name": "Eddga",
+    "map": "pay_fild11",
+    "respawn_minutes": 120,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1115.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/pay_fild10.webp"
+  },
+  {
+    "id": 6,
+    "name": "Phreeoni",
+    "map": "moc_fild17",
+    "respawn_minutes": 120,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1159.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/moc_fild17.webp"
+  },
+  {
+    "id": 7,
+    "name": "Orc Hero",
+    "map": "gef_fild14",
+    "respawn_minutes": 120,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1087.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/gef_fild03.webp"
+  },
+  {
+    "id": 8,
+    "name": "Orc Lord",
+    "map": "gef_fild10",
+    "respawn_minutes": 120,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1190.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/gef_fild10.webp"
+  },
+  {
+    "id": 9,
+    "name": "Golden Thief Bug",
+    "map": "prt_sewb4",
+    "respawn_minutes": 60,
+    "image": "https://static.ragnaplace.com/db/npc/gif/1086.gif",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/prt_sewb4.webp"
+  },
+  {
+    "id": 10,
+    "name": "Stormy Knight",
+    "map": "xmas_dun02",
+    "respawn_minutes": 120,
+    "image": "https://game.ragnaplace.com/ro/job/1251/0.png",
+    "map_thumbnail": "https://game.ragnaplace.com/ro/iro/map/xmas_dun02.webp"
+  }
+]
